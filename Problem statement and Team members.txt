@@ -1,0 +1,31 @@
+Problem 5: Library Fine and Book Reservation System
+
+
+Scenario: A library wants to track book loans, due dates, fines and
+reservations for books with limited copies.
+Build the prototype with these core requirements:
+1.   
+Maintain book inventory and
+member loan records.
+2.   
+Calculate overdue fines using a
+configurable per-day rate. #5rs perday 
+3.   
+Queue reservations when all
+copies are issued and allocate returned copies in order.
+4.   
+Show overdue members, available
+copies and reservation status.  # with member id
+
+Challenge / edge cases: Book copy count reaches zero; a book is returned late; member
+reserves the same title twice; invalid dates.
+
+Relevant Python concepts: Dictionaries, queue, date handling, classes, exception handling,
+CSV/JSON.
+
+
+
+Team Members
+Nishant Sharma (2026MCAR0041)
+Mohd Atif (2026MCAR0037)
+Chetan (2026MCAR0177)
